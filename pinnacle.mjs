@@ -222,7 +222,7 @@ async function run(deps) {
   if (!shouldRun(state, now, deps.force)) { log('contrôle Pinnacle : pas de passage prévu maintenant (' + state.used + ' requête(s) ce mois-ci)'); return { skipped: 'horaire' }; }
 
   const get = makeApi(key, state, deps.fetch);
-  const summary = { at: new Date(now).toISOString(), checked: 0, alerts: 0, needed: 0, unmatched: [] };
+  const summary = { at: new Date(now).toISOString(), checked: 0, alerts: 0, needed: 0, unmatched: [], matches: [] };
   try {
     const { list, errors } = await statalisEvents(now, deps.loadEvents);
     if (errors.length) log('ESPN : ' + errors.join(' ; '));
@@ -248,6 +248,7 @@ async function run(deps) {
         fixtures.push({ league: byT[fx.tournamentId], t: Date.parse(fx.startTime || fx.trueStartTime || ''), p1: fx.participant1Name || '', p2: fx.participant2Name || '', book });
       });
     }
+    summary.diag = { fixtures: diag.fixtures, withPinnacle: diag.withPinnacle, marches: diag.types, issues: [...diag.labels] };
     log('OddsPapi : ' + diag.fixtures + ' match(s) reçus, ' + diag.withPinnacle + ' avec Pinnacle ; marchés vus : ' +
       Object.entries(diag.types).map(([k, n]) => k + '×' + n).join(', ') + ' ; issues : ' + [...diag.labels].join(', '));
 
@@ -267,6 +268,12 @@ async function run(deps) {
         if (o) { found = { f, swap: o === 'crossed' }; break; }
       }
       if (!found) { summary.unmatched.push(hn + ' - ' + an); continue; }
+      // Diagnostic (sans cote) : appariement et favori de chaque côté, pour vérifier l'orientation domicile/extérieur
+      const ml = found.f.book.ml, favPin = ml.home && ml.away ? (ml.home < ml.away ? 'home' : 'away') : null;
+      const wins = sels.filter((x) => x.market === 'win');
+      summary.matches.push({ statalis: hn + ' - ' + an, pinnacle: found.f.p1 + ' - ' + found.f.p2, inverse: found.swap,
+        minutes: Math.round((found.f.t - t) / 60000), favStatalis: wins.length ? wins[0].side : null,
+        favPinnacle: favPin && found.swap ? (favPin === 'home' ? 'away' : 'home') : favPin });
       let any = false;
       for (const s of sels) {
         const q = pinProb(s, found.f.book, e.league.kind, found.swap);
@@ -297,7 +304,7 @@ function finish(state, summary, res, now, log) {
     writeJSON(OUT, out);
   }
   delete state.retryAt;
-  state.lastResult = Object.assign({}, summary, { unmatched: summary.unmatched.length });
+  state.lastResult = summary; // diagnostic sans aucune cote : noms des matchs appariés, favoris, types de marchés
   writeJSON(STATE, state);
   log('contrôle Pinnacle : ' + summary.checked + '/' + summary.needed + ' match(s) contrôlé(s), ' + summary.alerts + ' alerte(s), ' + state.used + ' requête(s) ce mois-ci' +
     (summary.unmatched.length ? ' ; non trouvés : ' + summary.unmatched.slice(0, 12).join(' | ') : ''));
