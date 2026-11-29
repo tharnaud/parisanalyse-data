@@ -1,32 +1,32 @@
 [
  {
-  "slug": "epl-not-che-2026-11-27",
+  "slug": "epl-eve-liv-2026-11-29",
   "types": [
    "moneyline"
   ],
   "ml": [
    [
-    "Will Nottingham Forest FC win on 2026-11-27?",
-    "Nottingham Forest FC",
+    "Will Everton FC win on 2026-11-29?",
+    "Everton FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.375\", \"0.625\"]"
+    "[\"0.205\", \"0.795\"]"
    ],
    [
-    "Will Nottingham Forest FC vs. Chelsea FC end in a draw?",
-    "Draw (Nottingham Forest FC vs. Chelsea FC)",
+    "Will Everton FC vs. Liverpool FC end in a draw?",
+    "Draw (Everton FC vs. Liverpool FC)",
     "[\"Yes\", \"No\"]",
-    "[\"0.285\", \"0.715\"]"
+    "[\"0.235\", \"0.765\"]"
    ],
    [
-    "Will Chelsea FC win on 2026-11-27?",
-    "Chelsea FC",
+    "Will Liverpool FC win on 2026-11-29?",
+    "Liverpool FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.345\", \"0.655\"]"
+    "[\"0.565\", \"0.435\"]"
    ]
   ]
  },
  {
-  "slug": "epl-not-che-2026-11-27-more-markets",
+  "slug": "epl-eve-liv-2026-11-29-more-markets",
   "types": [
    "spreads",
    "totals",
@@ -41,28 +41,28 @@
   "ml": []
  },
  {
-  "slug": "epl-not-che-2026-11-27-total-corners",
+  "slug": "epl-eve-liv-2026-11-29-total-corners",
   "types": [
    "total_corners"
   ],
   "ml": []
  },
  {
-  "slug": "epl-not-che-2026-11-27-halftime-result",
+  "slug": "epl-eve-liv-2026-11-29-halftime-result",
   "types": [
    "soccer_halftime_result"
   ],
   "ml": []
  },
  {
-  "slug": "epl-not-che-2026-11-27-exact-score",
+  "slug": "epl-eve-liv-2026-11-29-exact-score",
   "types": [
    "soccer_exact_score"
   ],
   "ml": []
  },
  {
-  "slug": "epl-not-che-2026-11-27-first-to-score",
+  "slug": "epl-eve-liv-2026-11-29-first-to-score",
   "types": [
    "soccer_first_to_score"
   ],
