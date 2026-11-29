@@ -187,6 +187,22 @@
     });
   }
 
+  /**
+   * Contrôle Pinnacle (2 passages par jour, publié à côté de odds.json) : pour chaque sélection contrôlée,
+   * 0 = Pinnacle d'accord, -N = Pinnacle plus prudent de N points. Jamais les cotes Pinnacle elles-mêmes.
+   */
+  function loadPinnacle(url) {
+    if (ST) url = MARKETS_URL;
+    const f = (url || MARKETS_URL).replace(/odds\.json$/, 'pinnacle.json');
+    if (f === (url || MARKETS_URL)) return Promise.reject(new Error('adresse sans odds.json'));
+    const bust = Math.floor(Date.now() / (10 * 60e3));
+    return fetchData(f + '?v=' + bust, 20000).then(function (d) {
+      if (!d || d.v !== 1 || !d.generatedAt || !d.sel || typeof d.sel !== 'object') throw new Error('format inattendu');
+      const sel = {};
+      Object.keys(d.sel).forEach(function (k) { const v = d.sel[k]; if (typeof v === 'number' && isFinite(v) && v <= 0 && v >= -100) sel[k] = Math.round(v); });
+      return { generatedAt: d.generatedAt, sel: sel };
+    });
+  }
 
-  root.Data = { LEAGUES: LEAGUES, MARKETS_URL: MARKETS_URL, loadEvents: loadEvents, loadInjuries: loadInjuries, loadResult: loadResult, loadMarkets: loadMarkets, loadHistory: loadHistory, espnDates: espnDates };
+  root.Data = { LEAGUES: LEAGUES, MARKETS_URL: MARKETS_URL, loadEvents: loadEvents, loadInjuries: loadInjuries, loadResult: loadResult, loadMarkets: loadMarkets, loadHistory: loadHistory, loadPinnacle: loadPinnacle, espnDates: espnDates };
 })(typeof window !== 'undefined' ? window : this);
