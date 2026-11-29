@@ -213,13 +213,43 @@ async function kalshi() {
 
 // ---------------------------------------------------------------- Historique 48 h
 // Une valeur par heure et par marché, codée sur 2 caractères (0 à 1000 = 0 à 100 %), « ~~ » = absent.
-const ALPH = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-_';
+// Format 2 (29/11/2026) : alphabet sans aucune lettre (chiffres et ponctuation, base 32). Avec l'ancien alphabet
+// (lettres, base 64), une série ressemblait parfois à une clé secrète (« VolcEngine Access Key ID ») et la protection
+// de GitHub bloquait la publication. Sans lettre, aucune série ne peut ressembler à une clé.
+const ALPH = '0123456789!#$%&()*+,-./:;<=>?@[]';
+const ALPH_V1 = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-_';
 const MISS = '~~';
 const MAX_POINTS = 49; // 48 h d'écart entre le premier et le dernier relevé
 function enc(p) {
   if (!(p > 0 && p < 1)) return MISS;
   const v = Math.round(p * 1000);
-  return ALPH[v >> 6] + ALPH[v & 63];
+  return ALPH[v >> 5] + ALPH[v & 31];
+}
+/** Série au format 1 -> format 2 (même valeurs). */
+function v1to2(str) {
+  let o = '';
+  for (let i = 0; i < str.length; i += 2) {
+    const a = str[i];
+    if (a === '~') { o += MISS; continue; }
+    const v = ALPH_V1.indexOf(a) * 64 + ALPH_V1.indexOf(str[i + 1]);
+    o += v >= 0 && v <= 1000 ? ALPH[v >> 5] + ALPH[v & 31] : MISS;
+  }
+  return o;
+}
+/** Historique précédent ramené au format 2 (le format 1 est converti, rien n'est perdu). */
+function asV2(prev) {
+  if (!prev || !Array.isArray(prev.t)) return null;
+  if (prev.v === 2) return prev;
+  if (prev.v !== 1) return null;
+  const out = { v: 2, generatedAt: prev.generatedAt, t: prev.t, polymarket: {}, kalshi: {} };
+  for (const src of ['polymarket', 'kalshi']) {
+    for (const [id, g] of Object.entries(prev[src] || {})) {
+      const k = {};
+      for (const key of Object.keys(g.k || {})) k[key] = v1to2(g.k[key]);
+      out[src][id] = { s: g.s, st: g.st, k };
+    }
+  }
+  return out;
 }
 const ladder = (p) => p >= 0.02 && p <= 0.98; // extrémités des échelles de handicaps : inutiles
 /** Prix d'un match à plat : clé -> probabilité (orientation propre à la source, relue par l'application). */
@@ -245,12 +275,13 @@ function flatten(src, g) {
  */
 function updateHistory(prev, result, now) {
   const T = Math.round(now / 60000);
-  const ok = prev && prev.v === 1 && Array.isArray(prev.t);
+  prev = asV2(prev);
+  const ok = !!prev;
   const t = ok ? prev.t.slice() : [];
   const replace = t.length > 0 && Math.floor(T / 60) === Math.floor(t[t.length - 1] / 60); // même heure : on remplace le dernier relevé
   if (replace) t[t.length - 1] = T; else t.push(T);
   const n = t.length;
-  const out = { v: 1, generatedAt: new Date(now).toISOString(), t, polymarket: {}, kalshi: {} };
+  const out = { v: 2, generatedAt: new Date(now).toISOString(), t, polymarket: {}, kalshi: {} };
   for (const src of ['polymarket', 'kalshi']) {
     const old = (ok && prev[src]) || {};
     const failed = !(result.sources[src] && result.sources[src].ok);
@@ -292,7 +323,7 @@ function updateHistory(prev, result, now) {
 }
 
 // ---------------------------------------------------------------- Publication
-export { polymarket, kalshi, sideOf, norm, updateHistory, flatten, enc };
+export { polymarket, kalshi, sideOf, norm, updateHistory, flatten, enc, asV2 };
 if (!process.env.PA_NO_MAIN) await main();
 async function main() {
 const result = { generatedAt: new Date().toISOString(), sources: {}, polymarket: [], kalshi: [] };
