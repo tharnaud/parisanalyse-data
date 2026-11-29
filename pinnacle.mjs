@@ -111,7 +111,21 @@ function pinnacleBook(fx, diag) {
   const b = slug && bo[slug];
   if (!b || b.suspended || b.bookmakerIsActive === false) return null;
   const out = { ml: {}, totals: {}, spreads: {} };
+  // Pinnacle range les corners et les cartons dans des matchs à part (mêmes équipes, mêmes types de marchés) :
+  // on garde seulement le match principal, celui du numéro Pinnacle du match (bookmakerFixtureId).
+  const groups = {};
   for (const m of Object.values(b.markets || {})) {
+    const parts = String(m.bookmakerMarketId || '').split('/');
+    if (parts[0] !== 'line' || parts.length < 7) continue;
+    (groups[parts[3]] = groups[parts[3]] || []).push(m);
+  }
+  const fid = String(b.bookmakerFixtureId || '');
+  const ids = Object.keys(groups);
+  let mainId = groups[fid] ? fid : null;
+  if (!mainId && ids.length === 1) mainId = ids[0];
+  if (diag) { diag.groups[ids.length] = (diag.groups[ids.length] || 0) + 1; diag.fid[groups[fid] ? 'trouve' : 'absent'] = (diag.fid[groups[fid] ? 'trouve' : 'absent'] || 0) + 1; }
+  if (!mainId) return null; // plusieurs matchs Pinnacle sans moyen sûr de reconnaître le principal : on s'abstient
+  for (const m of groups[mainId]) {
     if (m.marketActive === false) continue;
     const id = String(m.bookmakerMarketId || '');
     const parts = id.split('/');
@@ -129,7 +143,7 @@ function pinnacleBook(fx, diag) {
       else if (type === 'totals') {
         const mm = /^([\d.]+)\/(over|under)$/.exec(lab);
         if (mm) (out.totals[+mm[1]] = out.totals[+mm[1]] || {})[mm[2]] = price;
-      } else if (type === 'spread') {
+      } else if (type === 'spreads' || type === 'spread') {
         const mm = /^([+-]?[\d.]+)\/(home|away)$/.exec(lab);
         if (mm) {
           const h = +mm[1];
@@ -234,7 +248,7 @@ async function run(deps) {
     const byT = {}; // n° de compétition -> clé de ligue
     Object.entries(state.tournaments).forEach(([k, id]) => { byT[id] = k; });
     const fixtures = [];
-    const diag = { types: {}, labels: new Set(), fixtures: 0, withPinnacle: 0 };
+    const diag = { types: {}, labels: new Set(), fixtures: 0, withPinnacle: 0, groups: {}, fid: {} };
     for (let i = 0; i < tIds.length; i += 5) {
       const ids = tIds.slice(i, i + 5);
       const r = await get('odds-by-tournaments', { tournamentIds: ids.join(','), bookmaker: 'pinnacle', language: 'en', verbosity: 3, oddsFormat: 'decimal' });
@@ -248,7 +262,8 @@ async function run(deps) {
         fixtures.push({ league: byT[fx.tournamentId], t: Date.parse(fx.startTime || fx.trueStartTime || ''), p1: fx.participant1Name || '', p2: fx.participant2Name || '', book });
       });
     }
-    summary.diag = { fixtures: diag.fixtures, withPinnacle: diag.withPinnacle, marches: diag.types, issues: [...diag.labels] };
+    summary.diag = { fixtures: diag.fixtures, withPinnacle: diag.withPinnacle, groupes: diag.groups, numeroMatch: diag.fid,
+      marches: Object.fromEntries(Object.entries(diag.types).filter(([k]) => /^[a-z]/i.test(k))), issues: [...diag.labels] };
     log('OddsPapi : ' + diag.fixtures + ' match(s) reçus, ' + diag.withPinnacle + ' avec Pinnacle ; marchés vus : ' +
       Object.entries(diag.types).map(([k, n]) => k + '×' + n).join(', ') + ' ; issues : ' + [...diag.labels].join(', '));
 
