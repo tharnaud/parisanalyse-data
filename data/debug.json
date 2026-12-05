@@ -1,0 +1,73 @@
+[
+ {
+  "slug": "epl-che-liv-2026-12-05",
+  "types": [
+   "moneyline"
+  ],
+  "ml": [
+   [
+    "Will Chelsea FC win on 2026-12-05?",
+    "Chelsea FC",
+    "[\"Yes\", \"No\"]",
+    "[\"0.285\", \"0.715\"]"
+   ],
+   [
+    "Will Chelsea FC vs. Liverpool FC end in a draw?",
+    "Draw (Chelsea FC vs. Liverpool FC)",
+    "[\"Yes\", \"No\"]",
+    "[\"0.245\", \"0.755\"]"
+   ],
+   [
+    "Will Liverpool FC win on 2026-12-05?",
+    "Liverpool FC",
+    "[\"Yes\", \"No\"]",
+    "[\"0.475\", \"0.525\"]"
+   ]
+  ]
+ },
+ {
+  "slug": "epl-che-liv-2026-12-05-more-markets",
+  "types": [
+   "spreads",
+   "totals",
+   "both_teams_to_score",
+   "both_teams_to_score_first_half",
+   "first_half_totals",
+   "soccer_team_totals",
+   "soccer_first_half_team_totals",
+   "second_half_totals",
+   "first_half_spreads"
+  ],
+  "ml": []
+ },
+ {
+  "slug": "epl-che-liv-2026-12-05-total-corners",
+  "types": [
+   "total_corners",
+   "soccer_first_half_total_corners",
+   "soccer_team_total_corners"
+  ],
+  "ml": []
+ },
+ {
+  "slug": "epl-che-liv-2026-12-05-halftime-result",
+  "types": [
+   "soccer_halftime_result"
+  ],
+  "ml": []
+ },
+ {
+  "slug": "epl-che-liv-2026-12-05-exact-score",
+  "types": [
+   "soccer_exact_score"
+  ],
+  "ml": []
+ },
+ {
+  "slug": "epl-che-liv-2026-12-05-first-to-score",
+  "types": [
+   "soccer_first_to_score"
+  ],
+  "ml": []
+ }
+]
