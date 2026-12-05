@@ -9,7 +9,7 @@
     "Will Chelsea FC win on 2026-12-05?",
     "Chelsea FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.275\", \"0.725\"]"
+    "[\"0.265\", \"0.735\"]"
    ],
    [
     "Will Chelsea FC vs. Liverpool FC end in a draw?",
@@ -21,7 +21,7 @@
     "Will Liverpool FC win on 2026-12-05?",
     "Liverpool FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.465\", \"0.535\"]"
+    "[\"0.485\", \"0.515\"]"
    ]
   ]
  },
