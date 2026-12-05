@@ -9,19 +9,19 @@
     "Will Aston Villa FC win on 2026-12-05?",
     "Aston Villa FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.575\", \"0.425\"]"
+    "[\"0.615\", \"0.385\"]"
    ],
    [
     "Will Aston Villa FC vs. Crystal Palace FC end in a draw?",
     "Draw (Aston Villa FC vs. Crystal Palace FC)",
     "[\"Yes\", \"No\"]",
-    "[\"0.235\", \"0.765\"]"
+    "[\"0.225\", \"0.775\"]"
    ],
    [
     "Will Crystal Palace FC win on 2026-12-05?",
     "Crystal Palace FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.185\", \"0.815\"]"
+    "[\"0.165\", \"0.835\"]"
    ]
   ]
  },
@@ -47,7 +47,7 @@
     "Will Hull City AFC win on 2026-12-05?",
     "Hull City AFC",
     "[\"Yes\", \"No\"]",
-    "[\"0.105\", \"0.895\"]"
+    "[\"0.095\", \"0.905\"]"
    ]
   ]
  },
@@ -67,7 +67,7 @@
     "Will Leeds United FC vs. Ipswich Town FC end in a draw?",
     "Draw (Leeds United FC vs. Ipswich Town FC)",
     "[\"Yes\", \"No\"]",
-    "[\"0.195\", \"0.805\"]"
+    "[\"0.205\", \"0.795\"]"
    ],
    [
     "Will Ipswich Town FC win on 2026-12-05?",
@@ -87,19 +87,19 @@
     "Will Manchester United FC win on 2026-12-05?",
     "Manchester United FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.625\", \"0.375\"]"
+    "[\"0.605\", \"0.395\"]"
    ],
    [
     "Will Manchester United FC vs. Coventry City FC end in a draw?",
     "Draw (Manchester United FC vs. Coventry City FC)",
     "[\"Yes\", \"No\"]",
-    "[\"0.205\", \"0.795\"]"
+    "[\"0.235\", \"0.765\"]"
    ],
    [
     "Will Coventry City FC win on 2026-12-05?",
     "Coventry City FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.175\", \"0.825\"]"
+    "[\"0.165\", \"0.835\"]"
    ]
   ]
  },
