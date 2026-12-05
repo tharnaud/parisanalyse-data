@@ -1,32 +1,110 @@
 [
  {
-  "slug": "epl-che-liv-2026-12-05",
+  "slug": "epl-ast-cry-2026-12-05",
   "types": [
    "moneyline"
   ],
   "ml": [
    [
-    "Will Chelsea FC win on 2026-12-05?",
-    "Chelsea FC",
+    "Will Aston Villa FC win on 2026-12-05?",
+    "Aston Villa FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.265\", \"0.735\"]"
+    "[\"0.575\", \"0.425\"]"
    ],
    [
-    "Will Chelsea FC vs. Liverpool FC end in a draw?",
-    "Draw (Chelsea FC vs. Liverpool FC)",
+    "Will Aston Villa FC vs. Crystal Palace FC end in a draw?",
+    "Draw (Aston Villa FC vs. Crystal Palace FC)",
     "[\"Yes\", \"No\"]",
-    "[\"0.255\", \"0.745\"]"
+    "[\"0.235\", \"0.765\"]"
    ],
    [
-    "Will Liverpool FC win on 2026-12-05?",
-    "Liverpool FC",
+    "Will Crystal Palace FC win on 2026-12-05?",
+    "Crystal Palace FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.485\", \"0.515\"]"
+    "[\"0.185\", \"0.815\"]"
    ]
   ]
  },
  {
-  "slug": "epl-che-liv-2026-12-05-more-markets",
+  "slug": "epl-bou-hul-2026-12-05",
+  "types": [
+   "moneyline"
+  ],
+  "ml": [
+   [
+    "Will AFC Bournemouth win on 2026-12-05?",
+    "AFC Bournemouth",
+    "[\"Yes\", \"No\"]",
+    "[\"0.715\", \"0.285\"]"
+   ],
+   [
+    "Will AFC Bournemouth vs. Hull City AFC end in a draw?",
+    "Draw (AFC Bournemouth vs. Hull City AFC)",
+    "[\"Yes\", \"No\"]",
+    "[\"0.185\", \"0.815\"]"
+   ],
+   [
+    "Will Hull City AFC win on 2026-12-05?",
+    "Hull City AFC",
+    "[\"Yes\", \"No\"]",
+    "[\"0.105\", \"0.895\"]"
+   ]
+  ]
+ },
+ {
+  "slug": "epl-lee-ips-2026-12-05",
+  "types": [
+   "moneyline"
+  ],
+  "ml": [
+   [
+    "Will Leeds United FC win on 2026-12-05?",
+    "Leeds United FC",
+    "[\"Yes\", \"No\"]",
+    "[\"0.675\", \"0.325\"]"
+   ],
+   [
+    "Will Leeds United FC vs. Ipswich Town FC end in a draw?",
+    "Draw (Leeds United FC vs. Ipswich Town FC)",
+    "[\"Yes\", \"No\"]",
+    "[\"0.195\", \"0.805\"]"
+   ],
+   [
+    "Will Ipswich Town FC win on 2026-12-05?",
+    "Ipswich Town FC",
+    "[\"Yes\", \"No\"]",
+    "[\"0.125\", \"0.875\"]"
+   ]
+  ]
+ },
+ {
+  "slug": "epl-mun-cov-2026-12-05",
+  "types": [
+   "moneyline"
+  ],
+  "ml": [
+   [
+    "Will Manchester United FC win on 2026-12-05?",
+    "Manchester United FC",
+    "[\"Yes\", \"No\"]",
+    "[\"0.625\", \"0.375\"]"
+   ],
+   [
+    "Will Manchester United FC vs. Coventry City FC end in a draw?",
+    "Draw (Manchester United FC vs. Coventry City FC)",
+    "[\"Yes\", \"No\"]",
+    "[\"0.205\", \"0.795\"]"
+   ],
+   [
+    "Will Coventry City FC win on 2026-12-05?",
+    "Coventry City FC",
+    "[\"Yes\", \"No\"]",
+    "[\"0.175\", \"0.825\"]"
+   ]
+  ]
+ },
+ {
+  "slug": "epl-mun-cov-2026-12-05-more-markets",
   "types": [
    "spreads",
    "totals",
@@ -41,32 +119,17 @@
   "ml": []
  },
  {
-  "slug": "epl-che-liv-2026-12-05-total-corners",
+  "slug": "epl-lee-ips-2026-12-05-more-markets",
   "types": [
-   "total_corners",
-   "soccer_first_half_total_corners",
-   "soccer_team_total_corners"
-  ],
-  "ml": []
- },
- {
-  "slug": "epl-che-liv-2026-12-05-halftime-result",
-  "types": [
-   "soccer_halftime_result"
-  ],
-  "ml": []
- },
- {
-  "slug": "epl-che-liv-2026-12-05-exact-score",
-  "types": [
-   "soccer_exact_score"
-  ],
-  "ml": []
- },
- {
-  "slug": "epl-che-liv-2026-12-05-first-to-score",
-  "types": [
-   "soccer_first_to_score"
+   "spreads",
+   "totals",
+   "both_teams_to_score",
+   "both_teams_to_score_first_half",
+   "first_half_totals",
+   "soccer_team_totals",
+   "soccer_first_half_team_totals",
+   "second_half_totals",
+   "first_half_spreads"
   ],
   "ml": []
  }
