@@ -1,32 +1,32 @@
 [
  {
-  "slug": "epl-not-bri-2026-12-05",
+  "slug": "epl-bre-mac-2026-12-05",
   "types": [
    "moneyline"
   ],
   "ml": [
    [
-    "Will Nottingham Forest FC win on 2026-12-05?",
-    "Nottingham Forest FC",
-    "[\"Yes\", \"No\"]",
-    "[\"0.295\", \"0.705\"]"
-   ],
-   [
-    "Will Nottingham Forest FC vs. Brighton & Hove Albion FC end in a draw?",
-    "Draw (Nottingham Forest FC vs. Brighton & Hove Albion FC)",
+    "Will Brentford FC win on 2026-12-05?",
+    "Brentford FC",
     "[\"Yes\", \"No\"]",
     "[\"0.285\", \"0.715\"]"
    ],
    [
-    "Will Brighton & Hove Albion FC win on 2026-12-05?",
-    "Brighton & Hove Albion FC",
+    "Will Brentford FC vs. Manchester City FC end in a draw?",
+    "Draw (Brentford FC vs. Manchester City FC)",
     "[\"Yes\", \"No\"]",
-    "[\"0.415\", \"0.585\"]"
+    "[\"0.255\", \"0.745\"]"
+   ],
+   [
+    "Will Manchester City FC win on 2026-12-05?",
+    "Manchester City FC",
+    "[\"Yes\", \"No\"]",
+    "[\"0.465\", \"0.535\"]"
    ]
   ]
  },
  {
-  "slug": "epl-not-bri-2026-12-05-more-markets",
+  "slug": "epl-bre-mac-2026-12-05-more-markets",
   "types": [
    "spreads",
    "totals",
@@ -41,7 +41,7 @@
   "ml": []
  },
  {
-  "slug": "epl-not-bri-2026-12-05-total-corners",
+  "slug": "epl-bre-mac-2026-12-05-total-corners",
   "types": [
    "total_corners",
    "soccer_first_half_total_corners",
@@ -50,21 +50,21 @@
   "ml": []
  },
  {
-  "slug": "epl-not-bri-2026-12-05-halftime-result",
+  "slug": "epl-bre-mac-2026-12-05-halftime-result",
   "types": [
    "soccer_halftime_result"
   ],
   "ml": []
  },
  {
-  "slug": "epl-not-bri-2026-12-05-exact-score",
+  "slug": "epl-bre-mac-2026-12-05-exact-score",
   "types": [
    "soccer_exact_score"
   ],
   "ml": []
  },
  {
-  "slug": "epl-not-bri-2026-12-05-first-to-score",
+  "slug": "epl-bre-mac-2026-12-05-first-to-score",
   "types": [
    "soccer_first_to_score"
   ],
