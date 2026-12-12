@@ -1,0 +1,96 @@
+{
+ "generatedAt": "2026-12-07T16:27:17.460Z",
+ "from": "2026-11-02T11:15:42.097Z",
+ "to": "2026-12-07T11:15:42.097Z",
+ "days": 35,
+ "leagues": {
+  "eng.1": {
+   "espn": 51,
+   "espnWithDK": 51,
+   "pm": 51,
+   "kalshi": 51,
+   "seconds": 13
+  },
+  "esp.1": {
+   "espn": 42,
+   "espnWithDK": 42,
+   "pm": 42,
+   "kalshi": 42,
+   "seconds": 70
+  },
+  "ita.1": {
+   "espn": 40,
+   "espnWithDK": 40,
+   "pm": 40,
+   "kalshi": 40,
+   "seconds": 10
+  },
+  "ger.1": {
+   "espn": 36,
+   "espnWithDK": 33,
+   "pm": 36,
+   "kalshi": 36,
+   "seconds": 10
+  },
+  "fra.1": {
+   "espn": 37,
+   "espnWithDK": 37,
+   "pm": 37,
+   "kalshi": 36,
+   "seconds": 9
+  },
+  "uefa.champions": {
+   "espn": 36,
+   "espnWithDK": 36,
+   "pm": 36,
+   "kalshi": 36,
+   "seconds": 11
+  },
+  "uefa.europa": {
+   "espn": 36,
+   "espnWithDK": 36,
+   "pm": 36,
+   "kalshi": 37,
+   "seconds": 9
+  },
+  "nba": {
+   "espn": 244,
+   "espnWithDK": 244,
+   "pm": 241,
+   "kalshi": 244,
+   "seconds": 259
+  },
+  "nhl": {
+   "espn": 250,
+   "espnWithDK": 250,
+   "pm": 250,
+   "kalshi": 250,
+   "seconds": 227
+  },
+  "nfl": {
+   "espn": 72,
+   "espnWithDK": 72,
+   "pm": 71,
+   "kalshi": 72,
+   "seconds": 77
+  }
+ },
+ "requests": {
+  "gamma": 38,
+  "espn": 1224,
+  "kalshi": 1720,
+  "clob": 9897
+ },
+ "errors": {
+  "kalshi échec": 1
+ },
+ "espn": {
+  "summaries": 844,
+  "sansReponse": 0,
+  "sansPickcenter": 3,
+  "fournisseurs": {
+   "DraftKings": 841
+  }
+ },
+ "seconds": 695
+}
