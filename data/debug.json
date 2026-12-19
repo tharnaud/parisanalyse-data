@@ -1,84 +1,32 @@
 [
  {
-  "slug": "epl-mac-hul-2026-12-19",
+  "slug": "epl-liv-tot-2026-12-19",
   "types": [
    "moneyline"
   ],
   "ml": [
    [
-    "Will Manchester City FC win on 2026-12-19?",
-    "Manchester City FC",
+    "Will Liverpool FC win on 2026-12-19?",
+    "Liverpool FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.795\", \"0.205\"]"
+    "[\"0.505\", \"0.495\"]"
    ],
    [
-    "Will Manchester City FC vs. Hull City AFC end in a draw?",
-    "Draw (Manchester City FC vs. Hull City AFC)",
+    "Will Liverpool FC vs. Tottenham Hotspur FC end in a draw?",
+    "Draw (Liverpool FC vs. Tottenham Hotspur FC)",
     "[\"Yes\", \"No\"]",
-    "[\"0.125\", \"0.875\"]"
+    "[\"0.245\", \"0.755\"]"
    ],
    [
-    "Will Hull City AFC win on 2026-12-19?",
-    "Hull City AFC",
+    "Will Tottenham Hotspur FC win on 2026-12-19?",
+    "Tottenham Hotspur FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.075\", \"0.925\"]"
+    "[\"0.245\", \"0.755\"]"
    ]
   ]
  },
  {
-  "slug": "epl-lee-ful-2026-12-19",
-  "types": [
-   "moneyline"
-  ],
-  "ml": [
-   [
-    "Will Leeds United FC win on 2026-12-19?",
-    "Leeds United FC",
-    "[\"Yes\", \"No\"]",
-    "[\"0.515\", \"0.485\"]"
-   ],
-   [
-    "Will Leeds United FC vs. Fulham FC end in a draw?",
-    "Draw (Leeds United FC vs. Fulham FC)",
-    "[\"Yes\", \"No\"]",
-    "[\"0.285\", \"0.715\"]"
-   ],
-   [
-    "Will Fulham FC win on 2026-12-19?",
-    "Fulham FC",
-    "[\"Yes\", \"No\"]",
-    "[\"0.205\", \"0.795\"]"
-   ]
-  ]
- },
- {
-  "slug": "epl-bou-cov-2026-12-19",
-  "types": [
-   "moneyline"
-  ],
-  "ml": [
-   [
-    "Will AFC Bournemouth win on 2026-12-19?",
-    "AFC Bournemouth",
-    "[\"Yes\", \"No\"]",
-    "[\"0.695\", \"0.305\"]"
-   ],
-   [
-    "Will AFC Bournemouth vs. Coventry City FC end in a draw?",
-    "Draw (AFC Bournemouth vs. Coventry City FC)",
-    "[\"Yes\", \"No\"]",
-    "[\"0.195\", \"0.805\"]"
-   ],
-   [
-    "Will Coventry City FC win on 2026-12-19?",
-    "Coventry City FC",
-    "[\"Yes\", \"No\"]",
-    "[\"0.115\", \"0.885\"]"
-   ]
-  ]
- },
- {
-  "slug": "epl-bou-cov-2026-12-19-more-markets",
+  "slug": "epl-liv-tot-2026-12-19-more-markets",
   "types": [
    "spreads",
    "totals",
@@ -92,30 +40,32 @@
   "ml": []
  },
  {
-  "slug": "epl-lee-ful-2026-12-19-more-markets",
+  "slug": "epl-liv-tot-2026-12-19-total-corners",
   "types": [
-   "spreads",
-   "totals",
-   "both_teams_to_score",
-   "both_teams_to_score_first_half",
-   "first_half_totals",
-   "soccer_team_totals",
-   "soccer_first_half_team_totals",
-   "first_half_spreads"
+   "total_corners",
+   "soccer_first_half_total_corners",
+   "soccer_team_total_corners"
   ],
   "ml": []
  },
  {
-  "slug": "epl-mac-hul-2026-12-19-more-markets",
+  "slug": "epl-liv-tot-2026-12-19-halftime-result",
   "types": [
-   "spreads",
-   "totals",
-   "both_teams_to_score",
-   "both_teams_to_score_first_half",
-   "first_half_totals",
-   "soccer_team_totals",
-   "soccer_first_half_team_totals",
-   "first_half_spreads"
+   "soccer_halftime_result"
+  ],
+  "ml": []
+ },
+ {
+  "slug": "epl-liv-tot-2026-12-19-exact-score",
+  "types": [
+   "soccer_exact_score"
+  ],
+  "ml": []
+ },
+ {
+  "slug": "epl-liv-tot-2026-12-19-first-to-score",
+  "types": [
+   "soccer_first_to_score"
   ],
   "ml": []
  }
