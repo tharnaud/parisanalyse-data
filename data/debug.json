@@ -1,0 +1,72 @@
+[
+ {
+  "slug": "epl-bre-new-2026-12-19",
+  "types": [
+   "moneyline"
+  ],
+  "ml": [
+   [
+    "Will Brentford FC win on 2026-12-19?",
+    "Brentford FC",
+    "[\"Yes\", \"No\"]",
+    "[\"0.495\", \"0.505\"]"
+   ],
+   [
+    "Will Brentford FC vs. Newcastle United FC end in a draw?",
+    "Draw (Brentford FC vs. Newcastle United FC)",
+    "[\"Yes\", \"No\"]",
+    "[\"0.255\", \"0.745\"]"
+   ],
+   [
+    "Will Newcastle United FC win on 2026-12-19?",
+    "Newcastle United FC",
+    "[\"Yes\", \"No\"]",
+    "[\"0.255\", \"0.745\"]"
+   ]
+  ]
+ },
+ {
+  "slug": "epl-bre-new-2026-12-19-more-markets",
+  "types": [
+   "spreads",
+   "totals",
+   "both_teams_to_score",
+   "both_teams_to_score_first_half",
+   "first_half_totals",
+   "soccer_team_totals",
+   "soccer_first_half_team_totals",
+   "first_half_spreads"
+  ],
+  "ml": []
+ },
+ {
+  "slug": "epl-bre-new-2026-12-19-total-corners",
+  "types": [
+   "total_corners",
+   "soccer_first_half_total_corners",
+   "soccer_team_total_corners"
+  ],
+  "ml": []
+ },
+ {
+  "slug": "epl-bre-new-2026-12-19-halftime-result",
+  "types": [
+   "soccer_halftime_result"
+  ],
+  "ml": []
+ },
+ {
+  "slug": "epl-bre-new-2026-12-19-exact-score",
+  "types": [
+   "soccer_exact_score"
+  ],
+  "ml": []
+ },
+ {
+  "slug": "epl-bre-new-2026-12-19-first-to-score",
+  "types": [
+   "soccer_first_to_score"
+  ],
+  "ml": []
+ }
+]
