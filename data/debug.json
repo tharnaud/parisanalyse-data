@@ -9,7 +9,7 @@
     "Will Brentford FC win on 2026-12-19?",
     "Brentford FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.475\", \"0.525\"]"
+    "[\"0.485\", \"0.515\"]"
    ],
    [
     "Will Brentford FC vs. Newcastle United FC end in a draw?",
@@ -21,7 +21,7 @@
     "Will Newcastle United FC win on 2026-12-19?",
     "Newcastle United FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.265\", \"0.735\"]"
+    "[\"0.255\", \"0.745\"]"
    ]
   ]
  },
