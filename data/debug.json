@@ -1,32 +1,110 @@
 [
  {
-  "slug": "epl-ast-lee-2026-12-26",
+  "slug": "epl-ips-bre-2026-12-26",
   "types": [
    "moneyline"
   ],
   "ml": [
    [
-    "Will Aston Villa FC win on 2026-12-26?",
-    "Aston Villa FC",
+    "Will Ipswich Town FC win on 2026-12-26?",
+    "Ipswich Town FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.445\", \"0.555\"]"
+    "[\"0.205\", \"0.795\"]"
    ],
    [
-    "Will Aston Villa FC vs. Leeds United FC end in a draw?",
-    "Draw (Aston Villa FC vs. Leeds United FC)",
+    "Will Ipswich Town FC vs. Brentford FC end in a draw?",
+    "Draw (Ipswich Town FC vs. Brentford FC)",
     "[\"Yes\", \"No\"]",
-    "[\"0.275\", \"0.725\"]"
+    "[\"0.225\", \"0.775\"]"
    ],
    [
-    "Will Leeds United FC win on 2026-12-26?",
-    "Leeds United FC",
+    "Will Brentford FC win on 2026-12-26?",
+    "Brentford FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.275\", \"0.725\"]"
+    "[\"0.565\", \"0.435\"]"
    ]
   ]
  },
  {
-  "slug": "epl-ast-lee-2026-12-26-more-markets",
+  "slug": "epl-tot-bou-2026-12-26",
+  "types": [
+   "moneyline"
+  ],
+  "ml": [
+   [
+    "Will Tottenham Hotspur FC win on 2026-12-26?",
+    "Tottenham Hotspur FC",
+    "[\"Yes\", \"No\"]",
+    "[\"0.425\", \"0.575\"]"
+   ],
+   [
+    "Will Tottenham Hotspur FC vs. AFC Bournemouth end in a draw?",
+    "Draw (Tottenham Hotspur FC vs. AFC Bournemouth)",
+    "[\"Yes\", \"No\"]",
+    "[\"0.275\", \"0.725\"]"
+   ],
+   [
+    "Will AFC Bournemouth win on 2026-12-26?",
+    "AFC Bournemouth",
+    "[\"Yes\", \"No\"]",
+    "[\"0.295\", \"0.705\"]"
+   ]
+  ]
+ },
+ {
+  "slug": "epl-eve-sun-2026-12-26",
+  "types": [
+   "moneyline"
+  ],
+  "ml": [
+   [
+    "Will Everton FC win on 2026-12-26?",
+    "Everton FC",
+    "[\"Yes\", \"No\"]",
+    "[\"0.505\", \"0.495\"]"
+   ],
+   [
+    "Will Everton FC vs. Sunderland AFC end in a draw?",
+    "Draw (Everton FC vs. Sunderland AFC)",
+    "[\"Yes\", \"No\"]",
+    "[\"0.285\", \"0.715\"]"
+   ],
+   [
+    "Will Sunderland AFC win on 2026-12-26?",
+    "Sunderland AFC",
+    "[\"Yes\", \"No\"]",
+    "[\"0.215\", \"0.785\"]"
+   ]
+  ]
+ },
+ {
+  "slug": "epl-ful-bri-2026-12-26",
+  "types": [
+   "moneyline"
+  ],
+  "ml": [
+   [
+    "Will Fulham FC win on 2026-12-26?",
+    "Fulham FC",
+    "[\"Yes\", \"No\"]",
+    "[\"0.215\", \"0.785\"]"
+   ],
+   [
+    "Will Fulham FC vs. Brighton & Hove Albion FC end in a draw?",
+    "Draw (Fulham FC vs. Brighton & Hove Albion FC)",
+    "[\"Yes\", \"No\"]",
+    "[\"0.255\", \"0.745\"]"
+   ],
+   [
+    "Will Brighton & Hove Albion FC win on 2026-12-26?",
+    "Brighton & Hove Albion FC",
+    "[\"Yes\", \"No\"]",
+    "[\"0.535\", \"0.465\"]"
+   ]
+  ]
+ },
+ {
+  "slug": "epl-ful-bri-2026-12-26-more-markets",
   "types": [
    "spreads",
    "totals",
@@ -40,32 +118,16 @@
   "ml": []
  },
  {
-  "slug": "epl-ast-lee-2026-12-26-total-corners",
+  "slug": "epl-eve-sun-2026-12-26-more-markets",
   "types": [
-   "total_corners",
-   "soccer_first_half_total_corners",
-   "soccer_team_total_corners"
-  ],
-  "ml": []
- },
- {
-  "slug": "epl-ast-lee-2026-12-26-halftime-result",
-  "types": [
-   "soccer_halftime_result"
-  ],
-  "ml": []
- },
- {
-  "slug": "epl-ast-lee-2026-12-26-exact-score",
-  "types": [
-   "soccer_exact_score"
-  ],
-  "ml": []
- },
- {
-  "slug": "epl-ast-lee-2026-12-26-first-to-score",
-  "types": [
-   "soccer_first_to_score"
+   "spreads",
+   "totals",
+   "both_teams_to_score",
+   "both_teams_to_score_first_half",
+   "first_half_totals",
+   "soccer_team_totals",
+   "soccer_first_half_team_totals",
+   "first_half_spreads"
   ],
   "ml": []
  }
