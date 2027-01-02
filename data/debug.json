@@ -9,19 +9,19 @@
     "Will Nottingham Forest FC win on 2027-01-02?",
     "Nottingham Forest FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.515\", \"0.485\"]"
+    "[\"0.495\", \"0.505\"]"
    ],
    [
     "Will Nottingham Forest FC vs. Fulham FC end in a draw?",
     "Draw (Nottingham Forest FC vs. Fulham FC)",
     "[\"Yes\", \"No\"]",
-    "[\"0.275\", \"0.725\"]"
+    "[\"0.285\", \"0.715\"]"
    ],
    [
     "Will Fulham FC win on 2027-01-02?",
     "Fulham FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.205\", \"0.795\"]"
+    "[\"0.215\", \"0.785\"]"
    ]
   ]
  },
@@ -35,19 +35,19 @@
     "Will Sunderland AFC win on 2027-01-02?",
     "Sunderland AFC",
     "[\"Yes\", \"No\"]",
-    "[\"0.465\", \"0.535\"]"
+    "[\"0.495\", \"0.505\"]"
    ],
    [
     "Will Sunderland AFC vs. Hull City AFC end in a draw?",
     "Draw (Sunderland AFC vs. Hull City AFC)",
     "[\"Yes\", \"No\"]",
-    "[\"0.305\", \"0.695\"]"
+    "[\"0.295\", \"0.705\"]"
    ],
    [
     "Will Hull City AFC win on 2027-01-02?",
     "Hull City AFC",
     "[\"Yes\", \"No\"]",
-    "[\"0.225\", \"0.775\"]"
+    "[\"0.205\", \"0.795\"]"
    ]
   ]
  },
@@ -87,13 +87,13 @@
     "Will Liverpool FC win on 2027-01-02?",
     "Liverpool FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.795\", \"0.205\"]"
+    "[\"0.805\", \"0.195\"]"
    ],
    [
     "Will Liverpool FC vs. Coventry City FC end in a draw?",
     "Draw (Liverpool FC vs. Coventry City FC)",
     "[\"Yes\", \"No\"]",
-    "[\"0.135\", \"0.865\"]"
+    "[\"0.125\", \"0.875\"]"
    ],
    [
     "Will Coventry City FC win on 2027-01-02?",
@@ -113,19 +113,19 @@
     "Will Arsenal FC win on 2027-01-02?",
     "Arsenal FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.855\", \"0.145\"]"
+    "[\"0.835\", \"0.165\"]"
    ],
    [
     "Will Arsenal FC vs. Ipswich Town FC end in a draw?",
     "Draw (Arsenal FC vs. Ipswich Town FC)",
     "[\"Yes\", \"No\"]",
-    "[\"0.105\", \"0.895\"]"
+    "[\"0.125\", \"0.875\"]"
    ],
    [
     "Will Ipswich Town FC win on 2027-01-02?",
     "Ipswich Town FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.0405\", \"0.9595\"]"
+    "[\"0.0475\", \"0.9525\"]"
    ]
   ]
  },
