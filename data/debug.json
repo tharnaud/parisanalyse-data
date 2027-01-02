@@ -9,7 +9,7 @@
     "Will AFC Bournemouth win on 2027-01-02?",
     "AFC Bournemouth",
     "[\"Yes\", \"No\"]",
-    "[\"0.445\", \"0.555\"]"
+    "[\"0.425\", \"0.575\"]"
    ],
    [
     "Will AFC Bournemouth vs. Aston Villa FC end in a draw?",
@@ -21,7 +21,7 @@
     "Will Aston Villa FC win on 2027-01-02?",
     "Aston Villa FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.295\", \"0.705\"]"
+    "[\"0.315\", \"0.685\"]"
    ]
   ]
  },
