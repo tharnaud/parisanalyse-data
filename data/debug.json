@@ -9,7 +9,7 @@
     "Will Brighton & Hove Albion FC win on 2027-01-02?",
     "Brighton & Hove Albion FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.545\", \"0.455\"]"
+    "[\"0.565\", \"0.435\"]"
    ],
    [
     "Will Brighton & Hove Albion FC vs. Manchester United FC end in a draw?",
@@ -21,7 +21,7 @@
     "Will Manchester United FC win on 2027-01-02?",
     "Manchester United FC",
     "[\"Yes\", \"No\"]",
-    "[\"0.235\", \"0.765\"]"
+    "[\"0.215\", \"0.785\"]"
    ]
   ]
  },
