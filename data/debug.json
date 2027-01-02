@@ -1,136 +1,32 @@
 [
  {
-  "slug": "epl-not-ful-2027-01-02",
+  "slug": "epl-bou-ast-2027-01-02",
   "types": [
    "moneyline"
   ],
   "ml": [
    [
-    "Will Nottingham Forest FC win on 2027-01-02?",
-    "Nottingham Forest FC",
+    "Will AFC Bournemouth win on 2027-01-02?",
+    "AFC Bournemouth",
     "[\"Yes\", \"No\"]",
-    "[\"0.495\", \"0.505\"]"
+    "[\"0.445\", \"0.555\"]"
    ],
    [
-    "Will Nottingham Forest FC vs. Fulham FC end in a draw?",
-    "Draw (Nottingham Forest FC vs. Fulham FC)",
+    "Will AFC Bournemouth vs. Aston Villa FC end in a draw?",
+    "Draw (AFC Bournemouth vs. Aston Villa FC)",
     "[\"Yes\", \"No\"]",
-    "[\"0.285\", \"0.715\"]"
+    "[\"0.265\", \"0.735\"]"
    ],
    [
-    "Will Fulham FC win on 2027-01-02?",
-    "Fulham FC",
-    "[\"Yes\", \"No\"]",
-    "[\"0.215\", \"0.785\"]"
-   ]
-  ]
- },
- {
-  "slug": "epl-sun-hul-2027-01-02",
-  "types": [
-   "moneyline"
-  ],
-  "ml": [
-   [
-    "Will Sunderland AFC win on 2027-01-02?",
-    "Sunderland AFC",
-    "[\"Yes\", \"No\"]",
-    "[\"0.495\", \"0.505\"]"
-   ],
-   [
-    "Will Sunderland AFC vs. Hull City AFC end in a draw?",
-    "Draw (Sunderland AFC vs. Hull City AFC)",
+    "Will Aston Villa FC win on 2027-01-02?",
+    "Aston Villa FC",
     "[\"Yes\", \"No\"]",
     "[\"0.295\", \"0.705\"]"
-   ],
-   [
-    "Will Hull City AFC win on 2027-01-02?",
-    "Hull City AFC",
-    "[\"Yes\", \"No\"]",
-    "[\"0.205\", \"0.795\"]"
    ]
   ]
  },
  {
-  "slug": "epl-bre-cry-2027-01-02",
-  "types": [
-   "moneyline"
-  ],
-  "ml": [
-   [
-    "Will Brentford FC win on 2027-01-02?",
-    "Brentford FC",
-    "[\"Yes\", \"No\"]",
-    "[\"0.625\", \"0.375\"]"
-   ],
-   [
-    "Will Brentford FC vs. Crystal Palace FC end in a draw?",
-    "Draw (Brentford FC vs. Crystal Palace FC)",
-    "[\"Yes\", \"No\"]",
-    "[\"0.225\", \"0.775\"]"
-   ],
-   [
-    "Will Crystal Palace FC win on 2027-01-02?",
-    "Crystal Palace FC",
-    "[\"Yes\", \"No\"]",
-    "[\"0.155\", \"0.845\"]"
-   ]
-  ]
- },
- {
-  "slug": "epl-liv-cov-2027-01-02",
-  "types": [
-   "moneyline"
-  ],
-  "ml": [
-   [
-    "Will Liverpool FC win on 2027-01-02?",
-    "Liverpool FC",
-    "[\"Yes\", \"No\"]",
-    "[\"0.805\", \"0.195\"]"
-   ],
-   [
-    "Will Liverpool FC vs. Coventry City FC end in a draw?",
-    "Draw (Liverpool FC vs. Coventry City FC)",
-    "[\"Yes\", \"No\"]",
-    "[\"0.125\", \"0.875\"]"
-   ],
-   [
-    "Will Coventry City FC win on 2027-01-02?",
-    "Coventry City FC",
-    "[\"Yes\", \"No\"]",
-    "[\"0.075\", \"0.925\"]"
-   ]
-  ]
- },
- {
-  "slug": "epl-ars-ips-2027-01-02",
-  "types": [
-   "moneyline"
-  ],
-  "ml": [
-   [
-    "Will Arsenal FC win on 2027-01-02?",
-    "Arsenal FC",
-    "[\"Yes\", \"No\"]",
-    "[\"0.835\", \"0.165\"]"
-   ],
-   [
-    "Will Arsenal FC vs. Ipswich Town FC end in a draw?",
-    "Draw (Arsenal FC vs. Ipswich Town FC)",
-    "[\"Yes\", \"No\"]",
-    "[\"0.125\", \"0.875\"]"
-   ],
-   [
-    "Will Ipswich Town FC win on 2027-01-02?",
-    "Ipswich Town FC",
-    "[\"Yes\", \"No\"]",
-    "[\"0.0475\", \"0.9525\"]"
-   ]
-  ]
- },
- {
-  "slug": "epl-ars-ips-2027-01-02-more-markets",
+  "slug": "epl-bou-ast-2027-01-02-more-markets",
   "types": [
    "spreads",
    "totals",
@@ -140,6 +36,36 @@
    "soccer_team_totals",
    "soccer_first_half_team_totals",
    "first_half_spreads"
+  ],
+  "ml": []
+ },
+ {
+  "slug": "epl-bou-ast-2027-01-02-total-corners",
+  "types": [
+   "total_corners",
+   "soccer_first_half_total_corners",
+   "soccer_team_total_corners"
+  ],
+  "ml": []
+ },
+ {
+  "slug": "epl-bou-ast-2027-01-02-halftime-result",
+  "types": [
+   "soccer_halftime_result"
+  ],
+  "ml": []
+ },
+ {
+  "slug": "epl-bou-ast-2027-01-02-exact-score",
+  "types": [
+   "soccer_exact_score"
+  ],
+  "ml": []
+ },
+ {
+  "slug": "epl-bou-ast-2027-01-02-first-to-score",
+  "types": [
+   "soccer_first_to_score"
   ],
   "ml": []
  }
